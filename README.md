@@ -31,18 +31,29 @@ Ensure you have Python 3.12+ installed.
 
 ## Setup
 
+### Setup a venv
+```
+python -m venv .venv
+source .venv/bin/activate
+````
+
 ### Install dependencies
-`pip install langchain langchain-google-genai tenacity google-api-core pydantic`
+```
+pip install langchain langchain-google-genai tenacity google-api-core pydantic
+```
 
 
 ### Configure API Key
-`export GOOGLE_API_KEY="your_api_key_here"`
+```
+export GOOGLE_API_KEY="your_api_key_here"
+```
 
 
 ### Play
 
-`python main.py
-`
+```
+python main.py
+```
 
 ## Game Rules (Simplified)
 
